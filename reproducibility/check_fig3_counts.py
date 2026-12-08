@@ -1,4 +1,4 @@
-"""Verify the two positive-pair counts in Fig. 3 from archived contrasts."""
+"""Verify the two positive-pair counts in manuscript Fig. 4."""
 import csv
 from collections import Counter, defaultdict
 from decimal import Decimal
@@ -30,5 +30,5 @@ if groups != expected or any(set(values) != set(endpoints) for values in pairs.v
     raise ValueError(f"Incomplete set of matched fit pairs: {groups}")
 counts = {endpoint: sum(values[endpoint] > 0 for values in pairs.values()) for endpoint in endpoints}
 if counts != {"raw": 23, "effective": 19}:
-    raise ValueError(f"Counts disagree with Fig. 3: {counts}")
-print(f"Fig. 3 archived positive contrasts: raw {counts['raw']}/24; calibrated effective {counts['effective']}/24.")
+    raise ValueError(f"Counts disagree with Fig. 4: {counts}")
+print(f"Fig. 4 archived positive contrasts: raw {counts['raw']}/24; calibrated effective {counts['effective']}/24.")

@@ -15,6 +15,7 @@ python -m pip install -r reproducibility/requirements-demo.txt
 python reproducibility/example_synthetic.py
 python reproducibility/recompute.py --output dev_recomputed.csv
 python reproducibility/check_fig3_counts.py
+python reproducibility/check_frozen_diagnostics.py
 ```
 
 The synthetic example prints the raw and effective hit decisions for two invented fits. The archive checks verify the following results.
@@ -24,9 +25,16 @@ The synthetic example prints the raw and effective hit decisions for two invente
 | Dev fixed-operating-point contrasts | Derived per-component counts and the original resampling multiplicities | 196 estimates with their 95% component intervals |
 | Frozen regional raw target-phase differences | Aggregate repair, damage, both-hit and both-miss counts | 24 pair differences and four group means |
 | Frozen regional matched-noise contrasts | Aggregate curves and overlap of the two operating ranges | 24 point contrasts and four group means |
-| Figure 3 positive-pair counts | Archived raw and calibrated effective pair differences | Raw 23/24 and calibrated effective 19/24 |
+| Figure 4 positive-pair counts | Archived raw and calibrated effective pair differences | Raw 23/24 and calibrated effective 19/24 |
+| Figure 5 teacher–student transitions | Transition counts and seed-mean summaries | Teacher repair accounts for 5.73% and 8.26% of seed–record pairs and 52.02% and 59.11% of net gains |
+| Table 3 Dev factorial | Four arm rates and archived contrasts | Six outcomes for each arm and region with checks of the factorial contrasts |
+| Regional dual-phase results (Tables S35–S37) | Per-seed counts and archived intervals | Equal-seed dual-raw and dual-effective rates and specialist-minus-joint differences |
 
 The optional `--output PATH` argument writes the recomputed Dev table. Its `value`, `lo95`, and `hi95` columns are measured in percentage points. The remaining columns identify the region, architecture, endpoint, fitting subset and training stream. A subset and stream of zero identify the six-pair mean.
+
+The legacy script name `check_fig3_counts.py` also applies to Figure 4 in the current manuscript. To render the Figure 5 data with the archived plotting script, install Matplotlib 3.10.0 and run `python reproducibility/draw_teacher_student_transitions.py --out generated/fig5`. It writes PDF, SVG, and PNG audit renderings. The manuscript figure uses the author's vector layout.
+
+To run the LDR architecture on a 120 s synthetic waveform and obtain full-record D/P/S scores and reporting decisions, see the [CPU inference example](docs/IMPLEMENTATION.md#cpu-inference-example).
 
 ## Repository contents
 

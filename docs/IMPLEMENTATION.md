@@ -11,3 +11,14 @@ The code in `reproducibility/archived_code` records the original model definitio
 The snapshot preserves the original role mounts and interfaces. The controlled environment also supplies modules such as `archived_custodian`, `archived_score`, `evaluate` and `pnw_input_contract`. The CPU quick start exercises the portable portions with NumPy alone. It establishes the checks documented in [Data and access](DATA.md).
 
 Three machine-specific roots in the original scoring scripts are supplied through `CAGEO_BASELINE_ROOT`, `CAGEO_PNW_RUNTIME_ROOT` and `CAGEO_CRLBD_RUNTIME_ROOT`. These variables apply to the controlled runtime. The CPU scripts resolve their inputs relative to the repository.
+
+## CPU inference example
+
+Install PyTorch 2.11.0 for CPU in a Python 3.10 environment with NumPy 2.x. From the repository root run:
+
+```sh
+python -m pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu
+python reproducibility/example_waveform.py
+```
+
+The example generates a three-channel, 12,000-sample waveform at 100 Hz and uses the archived CRLBD window normalization and overlap merge with the LDR model. It prints D/P/S peak scores and zero-based sample indices, detection and phase reporting decisions, and a dual-phase reporting flag. Its fixed random initialization and demonstration thresholds make this an execution example. The outputs measure software behavior on synthetic input.

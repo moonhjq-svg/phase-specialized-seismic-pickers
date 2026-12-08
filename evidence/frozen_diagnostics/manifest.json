@@ -1,0 +1,30 @@
+{
+  "analysis_archive_sha256": "7522e36b4bfda8f2060cb9ca5d7d7a65369d70b8b358707939ed682c5c96e6f7",
+  "training_updates": 0,
+  "model_forwards": 0,
+  "reselected": 0,
+  "recalibrated": 0,
+  "fixed_seeds": [
+    41,
+    42,
+    43
+  ],
+  "eval_component_draws": 2000,
+  "evidence_sha256": {
+    "CRLBD_fixed_metrics.csv": "b02c59960c9b2a76ee22ec6939f392091466771fd2446014b8cbf12570bc2255",
+    "CRLBD_inheritance.csv": "4ea6cdf37c3cc8346c970a15ebe3009104531e138365b02e24ee89d62b2b5c6a",
+    "CRLBD_matched_Q.csv": "b1ce33f314169bd51991f9cc2a8f1238e02966cf44fc5b41362ccaeb895b28c8",
+    "CRLBD_Q_bounds.csv": "60eb219f40ef7ce827554ce36822b72ab83558307845f44c3b5a45733c028c91",
+    "CRLBD_transitions.csv": "56deedce0b5aa2a6a2a3794ed1618a894ee7eab49695d4c24f059c588784ca1a",
+    "factorial_anchor_config.csv": "030b8c9d7a6c0d2599bcd7aed91360c4ffb81b06fe6dff5bb445164a9a63f32e",
+    "factorial_dev.csv": "03519a98ffce32da2a6a404b646da0016f147c66462d10609ea9f7989b16f6c7",
+    "factorial_phase_matched_config.csv": "e84366d7f146a7c86a36f7e8ef90432dd468a14b2602f8500a3a5a2b975f82a8",
+    "PNW_fixed_metrics.csv": "7273de4421c0525dd59c87787e25d6d0526fd5995eccc98630fbc63758495ce9",
+    "PNW_inheritance.csv": "9a87d184170558b9e27bcd9badda30915813cdb07ed6bee154e1f9c1613e755b",
+    "PNW_matched_Q.csv": "83252ad970a65c2d4a70ece3566853117475e79acf2d54d2f8250ab6a30f7c5a",
+    "PNW_Q_bounds.csv": "a94698e37fea294a9ddb4b5c36669252fc1b5e16942a7967f65a0505b5e14b90",
+    "PNW_transitions.csv": "ced6f9eae3fdbe07fd9411b5769c8ac7376df00950ae177c8e33d558bec63fb5",
+    "table_S26_contrasts.csv": "cd92455ddadf1b9ea9da66042c38c30b584c6d79ca8d0c5fb4eb78298c02958b",
+    "table_S26_seed_inputs.csv": "038fb47875233ed8dc908fbe4eb311b51e394d009ee0b44d6c47b15b6a6f01d7"
+  }
+}
